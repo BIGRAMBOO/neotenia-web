@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neotenia | Estética y Bienestar</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap');
+
+        :root {
+            --rosa: #f6c1d1;
+            --verde: #c7e6d7;
+            --amarillo: #fff0b3;
+            --azul: #cfe7f5;
+            --texto: #333;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            color: var(--texto);
+            background: #fafafa;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--rosa), var(--amarillo));
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header img {
+            max-width: 160px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            letter-spacing: 4px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .quienes-somos {
+            background: var(--azul);
+            border-radius: 20px;
+            padding: 40px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .servicio {
+            overflow: hidden;
+
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .servicio img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .servicio h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+
+            margin-top: 0;
+        }
+
+        .beneficios {
+            background: var(--verde);
+            border-radius: 20px;
+            padding: 40px;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--verde), var(--azul));
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+            
+        /* Animaciones */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header img, header h1, header p {
+            animation: fadeUp 1s ease forwards;
+        }
+
+        header h1 {
+            animation-delay: 0.2s;
+        }
+
+        header p {
+            animation-delay: 0.4s;
+        }
+
+        .servicio {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .servicio:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px rgba(0,0,0,0.08);
+        }
+
+        .servicio img {
+            transition: transform 0.4s ease;
+        }
+
+        .servicio:hover img {
+            transform: scale(1.05);
+        }
+
+        .animate {
+            opacity: 0;
+        }
+
+        .animate.visible {
+            animation: fadeUp 0.8s ease forwards;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <!-- Sustituir src por la ruta real del logo -->
+    <img src="logo-neotenia.jpeg" alt="Logo Neotenia" style="background:#fff;border-radius:50%;padding:15px;">
+    <h1>NEOTENIA</h1>
+    <p>Estética y bienestar para una mejor calidad de vida</p>
+</header>
+
+<section class="quienes-somos animate">
+    <h2>¿Quiénes somos?</h2>
+    <p>
+        En <strong>Neotenia</strong> creemos que la estética y el bienestar son parte esencial de la calidad de vida.
+        Nos especializamos en llevar servicios de belleza y autocuidado directamente a residencias y centros de día,
+        creando experiencias que fomentan la autoestima, la relajación y el bienestar emocional.
+    </p>
+</section>
+
+<section class="animate">
+    <h2>Nuestros servicios</h2>
+    <div class="servicios">
+        <div class="servicio">
+            <img src="manicura.jpg" alt="Manicura y pedicura">
+            <h3>Manicura y Pedicura</h3>
+            <p>Cuidado e higiene de manos, pies y uñas adaptado a cada persona.</p>
+        </div>
+        <div class="servicio">
+            <img src="facial.jpg" alt="Tratamientos faciales">
+            <h3>Tratamientos faciales</h3>
+            <p>Rituales de relajación que ayudan a cuidar y revitalizar la piel.</p>
+        </div>
+        <div class="servicio">
+            <img src="maquillaje.jpg" alt="Maquillaje profesional">
+            <h3>Maquillaje</h3>
+            <p>Mejora de la apariencia personal respetando la naturalidad.</p>
+        </div>
+        <div class="servicio">
+            <img src="masaje.jpg" alt="Masajes relajantes">
+            <h3>Masajes</h3>
+            <p>Maniobras suaves para favorecer la circulación y liberar tensiones.</p>
+        </div>
+    </div>
+</section>
+
+<section class="beneficios animate">
+    <h2>Nuestro compromiso</h2>
+    <ul>
+        <li>Protocolos adaptados a las necesidades de cada cliente.</li>
+        <li>Entornos de confianza, respeto y cercanía.</li>
+        <li>Promoción del autocuidado y la autoestima.</li>
+        <li>Atención profesional y humana.</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Zaragoza, España · Tel: 616 982 737</p>
+    <p><a href="https://www.neotenia.com">www.neotenia.com</a> · @neotenia</p>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll('.animate');
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.2 });
+
+    elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
